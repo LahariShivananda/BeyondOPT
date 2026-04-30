@@ -1,0 +1,254 @@
+{
+    "467567576": {
+        "count": 20,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 70
+    },
+    "6767676767": {
+        "count": 8,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 70
+    },
+    "7667676767": {
+        "count": 5,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 70
+    },
+    "67676776": {
+        "count": 23,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 94
+    },
+    "6": {
+        "count": 45,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 100
+    },
+    "23456": {
+        "count": 9,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 25
+    },
+    "234567": {
+        "count": 6,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 40
+    },
+    "162525": {
+        "count": 8,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 30
+    },
+    "4656456466": {
+        "count": 2,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 60
+    },
+    "67567567": {
+        "count": 2,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 70
+    },
+    "67368": {
+        "count": 2,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 60
+    },
+    "55000000": {
+        "count": 3,
+        "mean": {
+            "typing_speed": 3.5,
+            "swipe_velocity": 4.0,
+            "decision_time": 3.0
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 55
+    },
+    "1": {
+        "count": 10,
+        "mean": {
+            "typing_speed": 4.066609395518647,
+            "swipe_velocity": 4.118407341304135,
+            "decision_time": 3.14321211433645
+        },
+        "m2": {
+            "typing_speed": 4.688834018038463,
+            "swipe_velocity": 2.7482267808651715,
+            "decision_time": 9.494270099287672
+        },
+        "trust_score": 40
+    },
+    "15": {
+        "count": 5,
+        "mean": {
+            "typing_speed": 3.732544176478748,
+            "swipe_velocity": 3.4106706458705247,
+            "decision_time": 3.4509076874139257
+        },
+        "m2": {
+            "typing_speed": 0.6030551067572043,
+            "swipe_velocity": 0.7993846026399498,
+            "decision_time": 4.3437365692776595
+        },
+        "trust_score": 55
+    },
+    "65675875687": {
+        "count": 1,
+        "mean": {
+            "typing_speed": 4.550616136297206,
+            "swipe_velocity": 3.3245667603641276,
+            "decision_time": 4.42072978408114
+        },
+        "m2": {
+            "typing_speed": 0.0,
+            "swipe_velocity": 0.0,
+            "decision_time": 0.0
+        },
+        "trust_score": 65
+    },
+    "76567567587": {
+        "count": 4,
+        "mean": {
+            "typing_speed": 4.252215210136884,
+            "swipe_velocity": 4.0027171073017325,
+            "decision_time": 3.9240783587516033
+        },
+        "m2": {
+            "typing_speed": 1.0571180908731574,
+            "swipe_velocity": 1.8675895783500684,
+            "decision_time": 1.0981556353600133
+        },
+        "trust_score": 50
+    },
+    "6756755879": {
+        "count": 3,
+        "mean": {
+            "typing_speed": 3.4666440925042816,
+            "swipe_velocity": 3.4962441793067067,
+            "decision_time": 3.552671720964158
+        },
+        "m2": {
+            "typing_speed": 0.09512268317229,
+            "swipe_velocity": 0.9047799305951594,
+            "decision_time": 2.2693823280746366
+        },
+        "trust_score": 55
+    },
+    "7657656578": {
+        "count": 2,
+        "mean": {
+            "typing_speed": 4.226481143298583,
+            "swipe_velocity": 4.4169807455917995,
+            "decision_time": 4.6908045364175415
+        },
+        "m2": {
+            "typing_speed": 0.7539674973611198,
+            "swipe_velocity": 0.06055601912634253,
+            "decision_time": 0.08107383198868578
+        },
+        "trust_score": 60
+    }
+}

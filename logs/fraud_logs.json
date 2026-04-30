@@ -1,0 +1,40 @@
+[
+    {
+        "timestamp": "2026-04-30 00:29:36",
+        "input": {
+            "location": "unusual",
+            "vpn": true,
+            "distance": 200,
+            "known_ip": false,
+            "amount": 15000,
+            "recipient": "new",
+            "frequency": "high",
+            "typing_speed": "fast",
+            "swipe_behavior": "weird",
+            "time_taken": 120,
+            "transaction_time": "night",
+            "login_status": "success",
+            "account_age": 1,
+            "fingerprint_verified": true
+        },
+        "result": {
+            "trust_score": 10,
+            "decision": "HIGH RISK - CAPTURE IMAGE",
+            "reasons": [
+                "Unusual location detected",
+                "VPN used in unusual location",
+                "Large distance from last login",
+                "Unknown IP address",
+                "High amount to new recipient",
+                "New recipient detected",
+                "Unusual transaction frequency",
+                "Unusual typing pattern detected",
+                "Abnormal swipe behavior",
+                "Unusual delay in transaction",
+                "Transaction at unusual time",
+                "New account with low history"
+            ],
+            "captured_image": "logs/images/user_20260430_002936.png"
+        }
+    }
+]

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Zero Trust Fraud Engine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+    🛡️ BEYONDOTP - An Intelligent Zero Trust Payment Security System
+</div>
+
+<div class="container">
+
+    <!-- INPUT PANEL -->
+    <div class="panel">
+
+        <h2>Transaction Input</h2>
+
+        <input id="user_id" placeholder="User ID">
+        <input id="amount" placeholder="Amount">
+        <input id="lat" placeholder="Latitude">
+        <input id="lon" placeholder="Longitude">
+        <input id="device" placeholder="Device Type">
+
+        <!-- ✅ FIXED BUTTON -->
+        <button type="button" id="analyzeBtn">Analyze Risk</button>
+
+    </div>
+
+    <!-- RESULT PANEL -->
+    <div class="result-panel">
+        <h2>Risk Analysis</h2>
+        <div id="output">Waiting for input...</div>
+    </div>
+
+    <!-- CAMERA SECTION -->
+    <div style="text-align:center; margin-top:20px;">
+    <video id="camera" width="300" autoplay style="display:none;"></video>
+    <canvas id="snapshot" style="display:none;"></canvas>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
